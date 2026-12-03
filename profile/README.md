@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile/assets/mdmv-logo.svg" alt="MDMV — Laboratório de Soluções Digitais" width="280" height="80">
+  <img src="assets/mdmv-logo.svg" alt="MDMV — Laboratório de Soluções Digitais" width="280" height="80">
 
   <h1>MDMV — Laboratório de Soluções Digitais</h1>
 
